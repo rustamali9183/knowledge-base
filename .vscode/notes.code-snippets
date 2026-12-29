@@ -1,0 +1,10 @@
+{
+  "Quarto note": {
+    "prefix": "study-note",
+    "body": ["---", "title: \"${1:Concept}\"", "description: \"${2:One-line summary}\"", "categories: [${3:Subject}]", "---", "", "## Quick revision", "", "$4", "", "## Intuition", "", "## Explanation", "", "## Examples", "", "## Common mistakes", "", "## Related concepts", "", "## Active recall", "", "$0"]
+  },
+  "Anki recall question": {
+    "prefix": "anki-card",
+    "body": ["<!-- anki: ${1:subject::topic} -->", "### ${2:Question?} {#${3:unique-card-id}}", "", "${4:Short answer}", "<!-- /anki -->", "$0"]
+  }
+}

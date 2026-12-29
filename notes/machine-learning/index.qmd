@@ -1,0 +1,7 @@
+---
+title: "Machine Learning"
+---
+
+Add concept pages in this directory. The sidebar discovers them automatically.
+
+- [Mean Squared Error (notebook)](mean-squared-error.ipynb)

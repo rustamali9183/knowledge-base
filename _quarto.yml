@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - notes/**/*.qmd
+    - notes/**/*.ipynb
+
+website:
+  title: "Rustam's Knowledge Base"
+  page-navigation: true
+  reader-mode: true
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 2
+    contents:
+      - text: Home
+        href: index.qmd
+      - auto: "notes/**"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    css: styles.css
+
+execute:
+  enabled: false

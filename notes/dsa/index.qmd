@@ -1,0 +1,7 @@
+---
+title: "Data Structures and Algorithms"
+---
+
+Add concept pages in this directory. The sidebar discovers them automatically.
+
+- [Binary Search](binary-search.qmd)

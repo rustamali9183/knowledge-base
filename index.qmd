@@ -1,0 +1,20 @@
+---
+title: "My Knowledge Base"
+---
+
+A personal library for learning, reference and revision. Use the sidebar or search to find a concept.
+
+## Subjects
+
+- [Programming](notes/programming/index.qmd)
+- [Data Structures and Algorithms](notes/dsa/index.qmd)
+- [Mathematics](notes/mathematics/index.qmd)
+- [Machine Learning](notes/machine-learning/index.qmd)
+- [Computer Science](notes/computer-science/index.qmd)
+
+## How I study
+
+1. Learn a concept and explain it in my own words.
+2. Add examples, formulas and mistakes to avoid.
+3. Write a few active recall questions and export them to Anki.
+4. Review in AnkiDroid; use the website for detailed explanations.

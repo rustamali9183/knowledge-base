@@ -1,0 +1,63 @@
+q---
+title: "Binary Search"
+description: "Search a sorted array by halving the remaining interval."
+categories: [DSA, Searching]
+---
+
+::: {.callout-tip}
+## Quick revision
+
+Binary search repeatedly halves a sorted search space. Time: $O(\log n)$; auxiliary space: $O(1)$ for the iterative version.
+:::
+
+## Intuition
+
+Compare the target with the middle element. In an ascending sorted array, if the target is greater, discard the left half; if smaller, discard the right half.
+
+## Implementation
+
+```python
+def binary_search(arr, target):
+    low, high = 0, len(arr) - 1
+    while low <= high:
+        mid = low + (high - low) // 2
+        if arr[mid] == target:
+            return mid
+        if arr[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+```
+
+## Complexity
+
+| Metric | Complexity |
+|---|---|
+| Worst-case time | $O(\log n)$ |
+| Auxiliary space | $O(1)$ |
+
+## Common mistakes
+
+- Using the algorithm on an unsorted array.
+- Updating a boundary to `mid` instead of `mid + 1` or `mid - 1` in this implementation.
+
+## Active recall
+
+<!-- anki: dsa::searching -->
+### Why must the array be sorted for ordinary binary search? {#dsa-binary-search-01}
+
+Sorted order lets a comparison with the middle element safely eliminate one half of the remaining search interval.
+<!-- /anki -->
+
+<!-- anki: dsa::searching complexity -->
+### What is the worst-case time complexity of binary search and why? {#dsa-binary-search-02}
+
+$O(\log n)$ because each comparison reduces the remaining interval to approximately half its size.
+<!-- /anki -->
+
+<!-- anki: dsa::searching -->
+### What auxiliary space does iterative binary search require? {#dsa-binary-search-03}
+
+$O(1)$, because it stores only a fixed number of variables.
+<!-- /anki -->

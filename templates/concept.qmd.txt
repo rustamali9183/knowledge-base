@@ -1,0 +1,25 @@
+---
+title: "Concept name"
+description: "One-line summary"
+categories: [Subject]
+---
+
+## Quick revision
+
+## Intuition
+
+## Explanation
+
+## Examples
+
+## Common mistakes
+
+## Related concepts
+
+## Active recall
+
+<!-- anki: subject::topic -->
+### Your question? {#subject-topic-01}
+
+Short answer.
+<!-- /anki -->
